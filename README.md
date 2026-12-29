@@ -2,7 +2,7 @@
 
 > Prakiraan cuaca resmi **BMKG** (3 hari ke depan, interval 3 jam) untuk wilayah **Tuban Kota** dan **Gresik Kota**, diperbarui otomatis oleh GitHub Actions dan ditampilkan langsung di README ini.
 
-🕒 **Update terakhir:** Selasa, 29 Desember 2026 pukul 23.51.19
+🕒 **Update terakhir:** Rabu, 30 Desember 2026 pukul 05.30.16
 🛰️ **Analisis data BMKG:** 2026-12-29T12:00:00
 📡 **Sumber data:** [BMKG — Data Prakiraan Cuaca Terbuka](https://data.bmkg.go.id/prakiraan-cuaca/)
 
@@ -12,8 +12,8 @@
 
 | Lokasi | Cuaca | Suhu | Kelembapan | Angin | Jam |
 | --- | --- | --- | --- | --- | --- |
-| Tuban Kota | <img src="https://api-apps.bmkg.go.id/storage/icon/cuaca/udara%20kabur.svg" width="22"> 🌫️ Udara Kabur | 26°C | 95% | 8 km/j | 00:00 WIB |
-| Gresik Kota | <img src="https://api-apps.bmkg.go.id/storage/icon/cuaca/udara%20kabur.svg" width="22"> 🌫️ Udara Kabur | 26°C | 96% | 1.6 km/j | 00:00 WIB |
+| Tuban Kota | <img src="https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-am.svg" width="22"> ☁️ Berawan | 25°C | 94% | 7.4 km/j | 06:00 WIB |
+| Gresik Kota | <img src="https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-am.svg" width="22"> ☁️ Berawan | 26°C | 95% | 2.3 km/j | 06:00 WIB |
 
 ---
 
@@ -26,8 +26,6 @@
 
 | 🕒 Jam (WIB) | ☁️ Cuaca | 🌡️ Suhu | 💧 Kelembapan | 💨 Angin | 🧭 Arah | 👁️ Jarak Pandang |
 | --- | --- | --- | --- | --- | --- | --- |
-| 00:00 | <img src="https://api-apps.bmkg.go.id/storage/icon/cuaca/udara%20kabur.svg" width="22" alt="Udara Kabur"> 🌫️ Udara Kabur | 26°C | 95% | 8 km/j | dari Tenggara | – |
-| 03:00 | <img src="https://api-apps.bmkg.go.id/storage/icon/cuaca/hujan%20ringan-pm.svg" width="22" alt="Hujan Ringan"> 🌦️ Hujan Ringan | 25°C | 95% | 4.2 km/j | dari Tenggara | – |
 | 06:00 | <img src="https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-am.svg" width="22" alt="Berawan"> ☁️ Berawan | 25°C | 94% | 7.4 km/j | dari Selatan | – |
 | 09:00 | <img src="https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-am.svg" width="22" alt="Berawan"> ☁️ Berawan | 28°C | 81% | 3.6 km/j | dari Tenggara | – |
 | 12:00 | <img src="https://api-apps.bmkg.go.id/storage/icon/cuaca/hujan%20ringan-am.svg" width="22" alt="Hujan Ringan"> 🌦️ Hujan Ringan | 27°C | 90% | 9.3 km/j | dari Barat Laut | – |
@@ -61,7 +59,7 @@
 
 | Hari | Cuaca Dominan | Suhu | Kelembapan |
 | --- | --- | --- | --- |
-| Rabu, 30 Desember 2026 | ☁️ Berawan | 25–28°C | 81–95% |
+| Rabu, 30 Desember 2026 | ☁️ Berawan | 25–28°C | 81–94% |
 | Kamis, 31 Desember 2026 | ☁️ Berawan | 25–30°C | 71–95% |
 | Jumat, 1 Januari 2027 | ☁️ Berawan | 25–26°C | 92–94% |
 
@@ -76,8 +74,6 @@
 
 | 🕒 Jam (WIB) | ☁️ Cuaca | 🌡️ Suhu | 💧 Kelembapan | 💨 Angin | 🧭 Arah | 👁️ Jarak Pandang |
 | --- | --- | --- | --- | --- | --- | --- |
-| 00:00 | <img src="https://api-apps.bmkg.go.id/storage/icon/cuaca/udara%20kabur.svg" width="22" alt="Udara Kabur"> 🌫️ Udara Kabur | 26°C | 96% | 1.6 km/j | dari Utara | – |
-| 03:00 | <img src="https://api-apps.bmkg.go.id/storage/icon/cuaca/hujan%20ringan-pm.svg" width="22" alt="Hujan Ringan"> 🌦️ Hujan Ringan | 25°C | 96% | 2.3 km/j | dari Tenggara | – |
 | 06:00 | <img src="https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-am.svg" width="22" alt="Berawan"> ☁️ Berawan | 26°C | 95% | 2.3 km/j | dari Tenggara | – |
 | 09:00 | <img src="https://api-apps.bmkg.go.id/storage/icon/cuaca/berawan-am.svg" width="22" alt="Berawan"> ☁️ Berawan | 28°C | 82% | 2.7 km/j | dari Utara | – |
 | 12:00 | <img src="https://api-apps.bmkg.go.id/storage/icon/cuaca/hujan%20ringan-am.svg" width="22" alt="Hujan Ringan"> 🌦️ Hujan Ringan | 30°C | 74% | 14.7 km/j | dari Barat Laut | – |
@@ -111,7 +107,7 @@
 
 | Hari | Cuaca Dominan | Suhu | Kelembapan |
 | --- | --- | --- | --- |
-| Rabu, 30 Desember 2026 | 🌦️ Hujan Ringan | 25–30°C | 74–96% |
+| Rabu, 30 Desember 2026 | ☁️ Berawan | 26–30°C | 74–95% |
 | Kamis, 31 Desember 2026 | ☁️ Berawan | 26–30°C | 71–97% |
 | Jumat, 1 Januari 2027 | ☁️ Berawan | 25–26°C | 94–96% |
 
